@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <meta name="description" content="Replace this with one sentence about you. It shows up in Google results.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    /* ---------- Colors and fonts: change these first ---------- */
+    :root {
+      --bg: #edf0f3;
+      --ink: #15222c;
+      --muted: #52626e;
+      --accent: #1d6a52;
+      --line: #cdd5db;
+      --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+      --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101a21;
+        --ink: #e6ecf0;
+        --muted: #9badb9;
+        --accent: #5fc9a3;
+        --line: #2a3a45;
+      }
+    }
+
+    /* ---------- Base ---------- */
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--text);
+      font-size: 1.125rem;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 5rem 1.5rem 3rem;
+    }
+    a {
+      color: var(--ink);
+      text-decoration-color: var(--accent);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.2em;
+    }
+    a:hover { color: var(--accent); }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* ---------- Top of page ---------- */
+    h1 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(3rem, 12vw, 5.5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      margin: 0 0 1.5rem;
+    }
+    .intro {
+      font-size: 1.35rem;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0;
+      max-width: 32rem;
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: 1.5rem;
+      letter-spacing: -0.01em;
+      margin: 0 0 1rem;
+    }
+    p { margin: 0 0 1rem; }
+
+    .projects { list-style: none; margin: 0; padding: 0; }
+    .projects li { margin-bottom: 1.5rem; }
+    .projects strong {
+      display: block;
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: 1.15rem;
+    }
+    .projects span { color: var(--muted); }
+
+    .contact { list-style: none; margin: 0; padding: 0; }
+    .contact li { margin-bottom: 0.4rem; }
+
+    footer {
+      margin-top: 4rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 480px) {
+      main { padding-top: 3rem; }
+      body { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+
+    <!-- 1. Your name and one sentence about what you do -->
+    <header>
+      <h1>Your Name</h1>
+      <p class="intro">One plain sentence about what you do and where you are. Example: I work in finance and live in Birmingham.</p>
+    </header>
+
+    <!-- 2. About: two or three short paragraphs is plenty -->
+    <section id="about">
+      <h2>About</h2>
+      <p>Write a few sentences about your background and what you care about. Keep it the way you would say it to someone you just met.</p>
+      <p>Add a second paragraph about what you are working on now or what you are looking for.</p>
+    </section>
+
+    <!-- 3. Work: copy one <li> block for each thing you want to show -->
+    <section id="work">
+      <h2>Work</h2>
+      <ul class="projects">
+        <li>
+          <strong><a href="#">Project or job title</a></strong>
+          <span>One line on what it was and what you did.</span>
+        </li>
+        <li>
+          <strong><a href="#">Second project or job</a></strong>
+          <span>One line on what it was and what you did.</span>
+        </li>
+        <li>
+          <strong><a href="#">Third project or job</a></strong>
+          <span>One line on what it was and what you did.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Contact: put in your real links -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li><a href="mailto:you@example.com">you@example.com</a></li>
+        <li><a href="https://www.linkedin.com/in/your-handle">LinkedIn</a></li>
+        <li><a href="https://github.com/your-handle">GitHub</a></li>
+      </ul>
+    </section>
+
+    <footer>&copy; 2026 Your Name</footer>
+
+  </main>
+</body>
+</html>
