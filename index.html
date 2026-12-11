@@ -3,165 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="Replace this with one sentence about you. It shows up in Google results.">
+  <title>James Noles</title>
+  <meta name="description" content="James Noles is an advisor in Birmingham, Alabama. Writing, background, and contact.">
+  <meta name="theme-color" content="#e0e0db">
+  <meta property="og:title" content="James Noles">
+  <meta property="og:description" content="Advisor in Birmingham, Alabama. Writing, background, and contact.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-  <style>
-    /* ---------- Colors and fonts: change these first ---------- */
-    :root {
-      --bg: #edf0f3;
-      --ink: #15222c;
-      --muted: #52626e;
-      --accent: #1d6a52;
-      --line: #cdd5db;
-      --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-      --text: "Source Serif 4", Georgia, "Times New Roman", serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #101a21;
-        --ink: #e6ecf0;
-        --muted: #9badb9;
-        --accent: #5fc9a3;
-        --line: #2a3a45;
-      }
-    }
-
-    /* ---------- Base ---------- */
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--text);
-      font-size: 1.125rem;
-      line-height: 1.65;
-    }
-    main {
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 5rem 1.5rem 3rem;
-    }
-    a {
-      color: var(--ink);
-      text-decoration-color: var(--accent);
-      text-decoration-thickness: 2px;
-      text-underline-offset: 0.2em;
-    }
-    a:hover { color: var(--accent); }
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    /* ---------- Top of page ---------- */
-    h1 {
-      font-family: var(--display);
-      font-weight: 700;
-      font-size: clamp(3rem, 12vw, 5.5rem);
-      line-height: 0.95;
-      letter-spacing: -0.03em;
-      margin: 0 0 1.5rem;
-    }
-    .intro {
-      font-size: 1.35rem;
-      line-height: 1.5;
-      color: var(--muted);
-      margin: 0;
-      max-width: 32rem;
-    }
-
-    /* ---------- Sections ---------- */
-    section {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--line);
-    }
-    h2 {
-      font-family: var(--display);
-      font-weight: 500;
-      font-size: 1.5rem;
-      letter-spacing: -0.01em;
-      margin: 0 0 1rem;
-    }
-    p { margin: 0 0 1rem; }
-
-    .projects { list-style: none; margin: 0; padding: 0; }
-    .projects li { margin-bottom: 1.5rem; }
-    .projects strong {
-      display: block;
-      font-family: var(--display);
-      font-weight: 500;
-      font-size: 1.15rem;
-    }
-    .projects span { color: var(--muted); }
-
-    .contact { list-style: none; margin: 0; padding: 0; }
-    .contact li { margin-bottom: 0.4rem; }
-
-    footer {
-      margin-top: 4rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    @media (max-width: 480px) {
-      main { padding-top: 3rem; }
-      body { font-size: 1.05rem; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- 1. Your name and one sentence about what you do -->
-    <header>
-      <h1>Your Name</h1>
-      <p class="intro">One plain sentence about what you do and where you are. Example: I work in finance and live in Birmingham.</p>
-    </header>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">James Noles</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#service">Service</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn" href="writing/">Writing</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- 2. About: two or three short paragraphs is plenty -->
-    <section id="about">
-      <h2>About</h2>
-      <p>Write a few sentences about your background and what you care about. Keep it the way you would say it to someone you just met.</p>
-      <p>Add a second paragraph about what you are working on now or what you are looking for.</p>
+  <main id="main">
+
+    <!-- ============ 1. Top of the page ============ -->
+    <section class="hero tex" id="top">
+      <div class="wrap">
+        <p class="label">James Noles</p>
+        <h1>Advisor in Birmingham. I ran a company, managed a national tour, now I manage capital.</h1>
+        <p class="intro">I work at The Welch Group, with a master's in financial planning. This site is where I keep my writing.</p>
+        <div class="actions">
+          <a class="btn" href="writing/">Read the writing</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+
+        <dl class="glance">
+          <div><dt>Based in</dt><dd>Birmingham, Alabama</dd></div>
+          <div><dt>Working at</dt><dd>The Welch Group</dd></div>
+          <div><dt>Studied at</dt><dd>University of Alabama, Auburn University</dd></div>
+          <div><dt>Elsewhere</dt><dd><a href="https://www.linkedin.com/in/jameslewisnolesiii">LinkedIn</a></dd></div>
+        </dl>
+      </div>
     </section>
 
-    <!-- 3. Work: copy one <li> block for each thing you want to show -->
-    <section id="work">
-      <h2>Work</h2>
-      <ul class="projects">
-        <li>
-          <strong><a href="#">Project or job title</a></strong>
-          <span>One line on what it was and what you did.</span>
-        </li>
-        <li>
-          <strong><a href="#">Second project or job</a></strong>
-          <span>One line on what it was and what you did.</span>
-        </li>
-        <li>
-          <strong><a href="#">Third project or job</a></strong>
-          <span>One line on what it was and what you did.</span>
-        </li>
-      </ul>
+    <!-- ============ 2. Writing: sends people to the catalog page ============ -->
+    <section class="band tex section" id="writing">
+      <div class="wrap">
+        <p class="label">Writing</p>
+        <h2>Essays and notes.</h2>
+        <p class="blurb">Everything I have published is in one place, newest first.</p>
+        <a class="btn" href="writing/">Browse the writing</a>
+      </div>
     </section>
 
-    <!-- 4. Contact: put in your real links -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <ul class="contact">
-        <li><a href="mailto:you@example.com">you@example.com</a></li>
-        <li><a href="https://www.linkedin.com/in/your-handle">LinkedIn</a></li>
-        <li><a href="https://github.com/your-handle">GitHub</a></li>
-      </ul>
+    <!-- ============ 3. About ============ -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="label">About</p>
+        <h2>I came to financial planning through banking, my own company, and a national tour.</h2>
+        <div class="about">
+          <div>
+            <p class="lead">I studied psychology at Auburn, then earned a master's in family financial planning and counseling at the University of Alabama.</p>
+            <p>Along the way I started a company, managed a national tour, and spent a summer in investment banking at Nomura. Today I am an associate advisor at The Welch Group in Birmingham.</p>
+            <!-- Add a sentence here about what you write about and why. -->
+          </div>
+          <div class="aside">
+            <h3>Credentials</h3>
+            <ul>
+              <li>Series 65</li>
+              <li>Securities Industry Essentials (SIE)</li>
+            </ul>
+            <h3>Languages</h3>
+            <ul>
+              <li>Spanish, intermediate</li>
+              <li>Arabic, beginner</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>&copy; 2026 Your Name</footer>
+    <!-- ============ 4. Experience and education ============ -->
+    <section class="section" id="experience" style="padding-top:0">
+      <div class="wrap">
+        <p class="label">Experience</p>
+        <h2>Where I've worked and studied.</h2>
+        <ol class="rows">
+          <li>
+            <span class="when">Sept 2026 to now</span>
+            <div><strong>Associate Advisor</strong><span class="org">The Welch Group, Birmingham, AL</span></div>
+            <p>Financial planning and investment work for individuals and families, covering portfolios, taxes, and long-term planning. I do the tax analysis and investment research behind client recommendations.</p>
+          </li>
+          <li>
+            <span class="when">June to Aug 2026</span>
+            <div><strong>Investment Banking Summer Analyst</strong><span class="org">Nomura, San Francisco, CA</span></div>
+            <p>Supported senior bankers on pitches and deals with financial models, company valuations, research, and client presentations. My main project was a 30-tab model for a $4.5 billion deal to buy a national auto parts retailer and take it private, financed with several layers of debt. It projected a 25% annual return over a five-year hold.</p>
+          </li>
+          <li>
+            <span class="when">Jan 2024 to June 2025</span>
+            <div><strong>Founder and Managing Partner</strong><span class="org">Backwater Productions LLC, Auburn, AL</span></div>
+            <p>Started a talent booking and production company for private clients. I spotted the gap in the market, designed the service and a commission model tuned to the cost of each job, and ran sales, pricing, and the finances. It brought in more than $250,000 in revenue and kept more than 20% of that as operating profit.</p>
+          </li>
+          <li>
+            <span class="when">Aug 2023 to Jan 2025</span>
+            <div><strong>Tour Manager</strong><span class="org">Mountain Grass Unit, national</span></div>
+            <p>Built a relationship with one of the country's fastest-growing artists, then moved into leading their expansion. I ran national tour logistics, including routing, lodging, vendors, and merchandise, along with the tour's budget and reporting. I worked with Red Light Management and Wasserman to line up the tour with the artist's business goals.</p>
+          </li>
+          <li>
+            <span class="when">Graduated 2026</span>
+            <div><strong>M.S., Consumer Sciences</strong><span class="org">University of Alabama</span></div>
+            <p>Family financial planning and counseling. 4.0 GPA.</p>
+          </li>
+          <li>
+            <span class="when">Graduated 2025</span>
+            <div><strong>B.A., Psychology</strong><span class="org">Auburn University</span></div>
+            <p>Minors in business and counseling. Summa cum laude, 3.9 GPA.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 5. Service and leadership ============ -->
+    <section class="section" id="service" style="padding-top:0">
+      <div class="wrap">
+        <p class="label">Service</p>
+        <h2>Beyond work.</h2>
+        <ol class="rows">
+          <li>
+            <span class="when">2022 to 2025</span>
+            <div><strong>Young Life, Student Leader</strong></div>
+            <p>Led weekly mentoring and small-group sessions for high school students, with a set curriculum and activities.</p>
+          </li>
+          <li>
+            <span class="when">2022 to 2025</span>
+            <div><strong>Central America development projects</strong><span class="org">Filter of Hope and Humanity &amp; Hope</span></div>
+            <p>Led infrastructure, water filtration, and farming projects in Costa Rica, Honduras, and El Salvador.</p>
+          </li>
+          <li>
+            <span class="when">May 2023</span>
+            <div><strong>Medical aid mission, Athens, Greece</strong><span class="org">Syrian and Afghan refugee relief</span></div>
+            <p>Supported clinical relief work across city health centers.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 6. Contact ============ -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <p class="label">Contact</p>
+        <h2>A short note is always welcome.</h2>
+        <a class="big" href="mailto:jamesnoles24@gmail.com">jamesnoles24@gmail.com</a>
+        <a class="btn" href="mailto:jamesnoles24@gmail.com">Send an email</a>
+      </div>
+    </section>
 
   </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="#top">James Noles</a>
+          <p>Birmingham, Alabama</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="writing/">Writing</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#service">Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Elsewhere</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/jameslewisnolesiii">LinkedIn</a></li>
+            <li><a href="mailto:jamesnoles24@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fine">
+        <span>&copy; 2026 James Noles</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
